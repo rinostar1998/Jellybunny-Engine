@@ -1,39 +1,171 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-    <Filter Include="Source Files">
-      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
-      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    <Filter Include="Jellybunny">
+      <UniqueIdentifier>{F1789B9C-DD30-DDE9-4638-B645320F78DA}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Header Files">
-      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
-      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    <Filter Include="Jellybunny\Core">
+      <UniqueIdentifier>{E9DB2AD6-5567-989A-5E78-1B8FCA82F49A}</UniqueIdentifier>
     </Filter>
-    <Filter Include="Resource Files">
-      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
-      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    <Filter Include="Jellybunny\Events">
+      <UniqueIdentifier>{B58B7311-21A2-71A7-6A19-FDC8D66E422F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Jellybunny\Math">
+      <UniqueIdentifier>{6A1C30D6-D6A7-9D9A-DFB8-208F4BC3F99A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Jellybunny\Platform">
+      <UniqueIdentifier>{6554A358-D1B5-8066-5A23-C718C683B725}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Jellybunny\Platform\OpenGL">
+      <UniqueIdentifier>{F9797295-E589-1E66-4E43-83843A720DFF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Jellybunny\Platform\Windows">
+      <UniqueIdentifier>{9F93DD9B-0BA1-0B82-9487-076D0094D738}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Jellybunny\Renderer">
+      <UniqueIdentifier>{B75B8033-23BD-5D41-AC2A-A4F3188B9400}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Jellybunny\UI">
+      <UniqueIdentifier>{7E720D5D-EA32-8993-B36D-D2101FEDCD6F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Jellybunny\UI\ImGui">
+      <UniqueIdentifier>{284E0DF8-94AF-EA05-1D1D-31B8897D21C5}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="source\Jellybunny\Core.h">
-      <Filter>Header Files</Filter>
+    <ClInclude Include="Source\Jellybunny.h" />
+    <ClInclude Include="Source\Jellybunny\Core\Application.h">
+      <Filter>Jellybunny\Core</Filter>
     </ClInclude>
-    <ClInclude Include="source\Jellybunny\Application.h">
-      <Filter>Header Files</Filter>
+    <ClInclude Include="Source\Jellybunny\Core\Core.h">
+      <Filter>Jellybunny\Core</Filter>
     </ClInclude>
-    <ClInclude Include="source\Jellybunny.h">
-      <Filter>Header Files</Filter>
+    <ClInclude Include="Source\Jellybunny\Core\Input.h">
+      <Filter>Jellybunny\Core</Filter>
     </ClInclude>
-    <ClInclude Include="source\Jellybunny\EntryPoint.h">
-      <Filter>Header Files</Filter>
+    <ClInclude Include="Source\Jellybunny\Core\KeyCodes.h">
+      <Filter>Jellybunny\Core</Filter>
     </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Core\Layer.h">
+      <Filter>Jellybunny\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Core\LayerStack.h">
+      <Filter>Jellybunny\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Core\Log.h">
+      <Filter>Jellybunny\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Core\Timestep.h">
+      <Filter>Jellybunny\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Core\Window.h">
+      <Filter>Jellybunny\Core</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\EntryPoint.h">
+      <Filter>Jellybunny</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Events\ApplicationEvent.h">
+      <Filter>Jellybunny\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Events\Event.h">
+      <Filter>Jellybunny\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Events\KeyEvent.h">
+      <Filter>Jellybunny\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Events\MouseEvent.h">
+      <Filter>Jellybunny\Events</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Math\Constants.h">
+      <Filter>Jellybunny\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Math\Math.h">
+      <Filter>Jellybunny\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Math\Matrix.h">
+      <Filter>Jellybunny\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Math\Quaternion.h">
+      <Filter>Jellybunny\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Math\SimdFunctions.h">
+      <Filter>Jellybunny\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Math\Vector2.h">
+      <Filter>Jellybunny\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Math\Vector3.h">
+      <Filter>Jellybunny\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Math\Vector4.h">
+      <Filter>Jellybunny\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Platform\OpenGL\OpenGLContext.h">
+      <Filter>Jellybunny\Platform\OpenGL</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Platform\Windows\WindowsWindow.h">
+      <Filter>Jellybunny\Platform\Windows</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\Renderer\GraphicsContext.h">
+      <Filter>Jellybunny\Renderer</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\Jellybunny\UI\ImGui\ImguiLayer.h">
+      <Filter>Jellybunny\UI\ImGui</Filter>
+    </ClInclude>
+    <ClInclude Include="Source\jbpch.h" />
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="source\Jellybunny\Core.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="Source\Jellybunny\Core\Application.cpp">
+      <Filter>Jellybunny\Core</Filter>
     </ClCompile>
-    <ClCompile Include="source\Jellybunny\Application.cpp">
-      <Filter>Source Files</Filter>
+    <ClCompile Include="Source\Jellybunny\Core\Core.cpp">
+      <Filter>Jellybunny\Core</Filter>
     </ClCompile>
+    <ClCompile Include="Source\Jellybunny\Core\Layer.cpp">
+      <Filter>Jellybunny\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Jellybunny\Core\LayerStack.cpp">
+      <Filter>Jellybunny\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Jellybunny\Core\Log.cpp">
+      <Filter>Jellybunny\Core</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Jellybunny\Math\Math.cpp">
+      <Filter>Jellybunny\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Jellybunny\Math\Matrix.cpp">
+      <Filter>Jellybunny\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Jellybunny\Math\Quaternion.cpp">
+      <Filter>Jellybunny\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Jellybunny\Math\SimdFunctions.cpp">
+      <Filter>Jellybunny\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Jellybunny\Math\Vector2.cpp">
+      <Filter>Jellybunny\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Jellybunny\Math\Vector3.cpp">
+      <Filter>Jellybunny\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Jellybunny\Math\Vector4.cpp">
+      <Filter>Jellybunny\Math</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Jellybunny\Platform\OpenGL\OpenGLContext.cpp">
+      <Filter>Jellybunny\Platform\OpenGL</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Jellybunny\Platform\Windows\WindowsInput.cpp">
+      <Filter>Jellybunny\Platform\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Jellybunny\Platform\Windows\WindowsWindow.cpp">
+      <Filter>Jellybunny\Platform\Windows</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Jellybunny\UI\ImGui\ImGuiBuild.cpp">
+      <Filter>Jellybunny\UI\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\Jellybunny\UI\ImGui\ImGuiLayer.cpp">
+      <Filter>Jellybunny\UI\ImGui</Filter>
+    </ClCompile>
+    <ClCompile Include="Source\jbpch.cpp" />
   </ItemGroup>
 </Project>

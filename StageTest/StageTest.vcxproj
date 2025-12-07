@@ -133,7 +133,7 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="source\StageTest.cpp" />
+    <ClCompile Include="Source\StageTest.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\Jellybunny\Jellybunny.vcxproj">
