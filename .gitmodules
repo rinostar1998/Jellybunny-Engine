@@ -3,4 +3,5 @@
 	url = https://github.com/rinostar1998/glfw
 [submodule "Jellybunny/vendor/imgui"]
 	path = Jellybunny/vendor/imgui
+	branch = docking
 	url = https://github.com/rinostar1998/imgui
