@@ -1,2 +1,2 @@
 # Jellybunny-Engine
-Jellybunny Game Engine With 3D and code I can read
+Simplified version used only for testing certain things or smth. Prolly gonna delete
